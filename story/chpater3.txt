@@ -1,2 +1,2 @@
-This is my third chapter of git 
+This is my third chapter of git branch 
 hello , everyone !
